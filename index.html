@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATSQ · Asociación de Profesionales de Trabajo Social, Quiché</title>
+<meta name="description" content="Asociación de Profesionales de Trabajo Social del Departamento del Quiché (ATSQ). Por un Trabajo Social con presencia, posicionamiento e incidencia.">
+<meta property="og:title" content="ATSQ · Asociación de Profesionales de Trabajo Social, Quiché">
+<meta property="og:description" content="Por un Trabajo Social con presencia, posicionamiento e incidencia.">
+<meta property="og:image" content="/img/logo-atsq.png">
+<link rel="icon" href="/img/logo-atsq.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#1d1a17; --muted:#5d554d; --paper:#fbf7f0; --card:#fff; --line:#e6dccb;
+  --yellow:#f2c600; --black:#141414; --red:#c8281e; --green:#2f7d3a; --orange:#e8873a;
+  --max:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.15;font-weight:700}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.strip{height:6px;background:linear-gradient(90deg,var(--yellow) 0 25%,var(--black) 25% 50%,var(--red) 50% 75%,var(--green) 75%)}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(251,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fraunces,serif;font-weight:700;font-size:1.25rem;letter-spacing:.02em}
+.brand i{width:12px;height:12px;border-radius:50%;background:var(--red);display:inline-block;box-shadow:-16px 0 0 var(--yellow)}
+.brand span{margin-left:10px}
+nav ul{display:flex;gap:4px;list-style:none}
+nav a{display:block;padding:8px 11px;border-radius:8px;text-decoration:none;font-size:.9rem;font-weight:500;color:var(--muted)}
+nav a:hover{background:#f0e7d6;color:var(--ink)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;padding:8px 12px;font:inherit;font-weight:600;cursor:pointer}
+
+/* hero */
+.hero{padding:56px 0 64px}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:20px}
+.hero h1 em{font-style:italic;color:var(--red);font-weight:500}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:34em;margin-bottom:28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:.95rem;border:2px solid var(--ink)}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.primary:hover{background:var(--red);border-color:var(--red)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.logo-card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 20px 50px -25px rgba(60,40,10,.35)}
+.logo-card img{width:100%;height:auto;display:block}
+
+/* sections */
+section{padding:72px 0}
+section.alt{background:#fff;border-block:1px solid var(--line)}
+.head{max-width:700px;margin-bottom:40px}
+.head h2{font-size:clamp(1.8rem,3.4vw,2.6rem)}
+.head .eyebrow{margin-bottom:10px}
+.head p{color:var(--muted);margin-top:12px}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.panel h3{font-size:1.4rem;margin-bottom:12px}
+.panel p+p{margin-top:12px}
+.panel.dark{background:var(--ink);color:#f5efe4;border-color:var(--ink)}
+.panel.dark h3{color:var(--yellow)}
+.panel.tint{background:#fff6d6;border-color:#ecd98a}
+
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.mv .panel{padding:36px}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;padding:4px 12px;border-radius:999px;margin-bottom:16px}
+.tag.y{background:var(--yellow);color:var(--black)}
+.tag.r{background:var(--red);color:#fff}
+
+/* numbered lists */
+.fines{list-style:none;counter-reset:f;display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.fines li{counter-increment:f;display:flex;gap:16px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px}
+.fines li::before{content:counter(f);flex:0 0 38px;height:38px;border-radius:50%;background:var(--black);color:var(--yellow);font-family:Fraunces,serif;font-weight:700;display:grid;place-items:center}
+.note{margin-top:20px;padding:22px 26px;border-left:6px solid var(--orange);background:var(--paper);border-radius:0 16px 16px 0;color:var(--muted)}
+.note strong{color:var(--ink)}
+
+.chips{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.chips li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;font-weight:500;border-top:4px solid var(--c,var(--yellow))}
+.chips li:nth-child(4n+1){--c:var(--yellow)}
+.chips li:nth-child(4n+2){--c:var(--black)}
+.chips li:nth-child(4n+3){--c:var(--red)}
+.chips li:nth-child(4n){--c:var(--green)}
+
+.quote{font-family:Fraunces,serif;font-size:clamp(1.3rem,2.4vw,1.8rem);line-height:1.4;font-weight:500}
+.quote+p{margin-top:18px;color:#d9d0c0}
+
+.pol{list-style:none;columns:2;column-gap:32px}
+.pol li{break-inside:avoid;padding:14px 0 14px 26px;border-bottom:1px solid var(--line);position:relative}
+.pol li::before{content:"";position:absolute;left:0;top:23px;width:10px;height:10px;border-radius:50%;background:var(--red)}
+
+.soon{border:2px dashed var(--line);border-radius:20px;padding:40px;text-align:center;color:var(--muted);background:var(--card)}
+.soon strong{display:block;font-family:Fraunces,serif;font-size:1.3rem;color:var(--ink);margin-bottom:6px}
+
+.identity{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.swatches{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.swatches span{width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
+
+footer{background:var(--black);color:#cfc6b6;padding:44px 0;font-size:.95rem}
+footer .row{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:54px;background:#fff;border-radius:10px;padding:6px}
+footer p.lema{font-family:Fraunces,serif;font-style:italic;color:var(--yellow);font-size:1.1rem}
+
+@media (max-width:860px){
+  .hero .grid,.two,.mv,.identity{grid-template-columns:1fr}
+  .fines,.chips{grid-template-columns:1fr}
+  .chips{grid-template-columns:1fr 1fr}
+  .pol{columns:1}
+  .menu-btn{display:block}
+  nav{position:absolute;top:68px;left:0;right:0;background:var(--paper);border-bottom:1px solid var(--line);display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:10px 20px 16px}
+  section{padding:52px 0}
+  .hero{padding:36px 0 44px}
+}
+@media (max-width:480px){.chips{grid-template-columns:1fr}.panel,.mv .panel{padding:24px}}
+</style>
+</head>
+<body>
+<div class="strip"></div>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio"><i></i><span>ATSQ</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav" onclick="const n=document.getElementById('nav');const o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menú</button>
+    <nav id="nav" aria-label="Principal">
+      <ul>
+        <li><a href="#quienes-somos">Quiénes somos</a></li>
+        <li><a href="#mision-vision">Misión y visión</a></li>
+        <li><a href="#fines">Fines</a></li>
+        <li><a href="#valores">Valores</a></li>
+        <li><a href="#fundamentos">Fundamentos</a></li>
+        <li><a href="#historia">Historia</a></li>
+        <li><a href="#junta">Junta directiva</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+<div class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow">Departamento del Quiché · Guatemala</p>
+      <h1>Asociación de Profesionales de <em>Trabajo Social</em></h1>
+      <p>“Por un Trabajo Social con presencia, posicionamiento e incidencia.” Una organización gremial que promueve el desarrollo integral, el conocimiento científico y el Buen Vivir del Quiché.</p>
+      <div class="btns">
+        <a class="btn primary" href="#quienes-somos">Conócenos</a>
+        <a class="btn ghost" href="#mision-vision">Misión y visión</a>
+      </div>
+    </div>
+    <div class="logo-card"><img src="/img/logo-atsq.png" alt="Logotipo de la Asociación de Profesionales de Trabajo Social, Departamento del Quiché (ATSQ)" width="396" height="176"></div>
+  </div>
+</div>
+
+<section id="quienes-somos" class="alt">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Quiénes somos</p><h2>Naturaleza y objeto de la Asociación</h2></div>
+    <div class="two">
+      <div class="panel"><h3>Naturaleza</h3><p>La Asociación es una organización de carácter privado, gremial, no lucrativa, no religiosa, no política partidista; social, cultural, educativa, humanitaria, de asistencia social y de desarrollo integral de sus asociados.</p></div>
+      <div class="panel tint"><h3>Objeto</h3><p>Promover el desarrollo integral a través de la organización y participación de los asociados que son profesionales de Trabajo Social.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="mision-vision">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Hacia dónde vamos</p><h2>Misión y visión</h2></div>
+    <div class="mv">
+      <article class="panel">
+        <span class="tag y">Misión</span>
+        <p>Somos una organización gremial, no gubernamental, no política partidista, de carácter social y civil, que promueve para el gremio de profesionales de Trabajo Social oportunidades de crecimiento y desarrollo académico, científico, económico, cultural y político.</p>
+        <p>Provee servicios de asesorías y consultorías a entidades gubernamentales, no gubernamentales y de la cooperación. Impulsa políticas, planes, programas y proyectos de desarrollo social y la promoción del <strong>Buen Vivir</strong> del departamento de Quiché.</p>
+      </article>
+      <article class="panel dark">
+        <span class="tag r">Visión · 2029</span>
+        <p>Para el año 2029, la Asociación de Profesionales de Trabajo Social en el departamento de Quiché ejerce un liderazgo, reconocimiento y compromiso sólido en la defensa de los intereses gremiales, así como de las demandas de los pueblos que coexisten en el departamento.</p>
+        <p>Contribuye en la construcción de una sociedad más democrática, fundamentada en valores humanos, y facilita procesos de desarrollo social con criterios científicos, pertinencia cultural y competitividad. Promueve y respeta los procesos de participación, consensos y acuerdos, incidiendo en las propuestas de nuevos modelos de desarrollo, con un gremio competitivo y en vanguardia ante los desafíos del crecimiento y desarrollo humano.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="fines" class="alt">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Nuestros fines</p><h2>Lo que nos proponemos</h2></div>
+    <ol class="fines">
+      <li>Gestionar proyectos para el desarrollo académico, profesional y científico de los asociados, para el mejoramiento e innovación de sus competencias.</li>
+      <li>Impulsar y fortalecer la producción del conocimiento científico a través de procesos de investigación e intercambio con otras organizaciones afines.</li>
+      <li>Participar en espacios de intercambio profesional en coordinación con otras disciplinas y entidades académicas en el ámbito nacional e internacional.</li>
+      <li>Promover en el ámbito departamental y nacional una cartera de servicios profesionales a través de la ejecución de programas de desarrollo social que respondan a la problemática social y económica de los asociados.</li>
+      <li>Fortalecer la integración gremial para la promoción de programas que respondan a la responsabilidad social de los profesionales de Trabajo Social.</li>
+      <li>Organizar actividades conmemorativas relacionadas con Trabajo Social y otras de importancia para otras disciplinas de las ciencias sociales.</li>
+      <li>Promover propuestas de iniciativas y modelos de desarrollo social-cultural, en alianza con otras organizaciones e instituciones.</li>
+      <li>Fortalecer la cooperación y ayuda mutua entre los asociados con relación a programas de asistencia y desarrollo.</li>
+    </ol>
+    <p class="note"><strong>Otras actividades.</strong> La Asociación también podrá aceptar donaciones internas y externas; sostener los programas y actividades de la Asociación; contratar empréstitos y celebrar convenios con personas individuales e instituciones de carácter nacional e internacional para el logro de sus fines.</p>
+  </div>
+</section>
+
+<section id="valores">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Principios y valores</p><h2>Lo que nos guía</h2></div>
+    <ul class="chips">
+      <li>Ética profesional</li>
+      <li>Responsabilidad social</li>
+      <li>Disposición para el servicio</li>
+      <li>Contribuir a los procesos de desarrollo social</li>
+      <li>Actualización continua</li>
+      <li>Promoción y defensa de los derechos humanos</li>
+      <li>Promover la autodeterminación y la autonomía</li>
+      <li>Promoción del “Buen Vivir”</li>
+      <li>Abogar por la justicia social</li>
+    </ul>
+  </div>
+</section>
+
+<section id="fundamentos" class="alt">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Fundamentos filosóficos</p><h2>Un Trabajo Social crítico y con raíces</h2></div>
+    <div class="two">
+      <div class="panel dark"><p class="quote">Somos de la tendencia de un Trabajo Social profesional crítico, con mayor presencia, posicionamiento e incidencia, con visión de totalidad de la realidad.</p></div>
+      <div class="panel"><p>Como Asociación nos concebimos como un espacio de estudio y análisis científico de la problemática social, política, cultural, económica y educativa, sin perder de vista los saberes territoriales y las prácticas ancestrales, para promover procesos de intervención de manera articulada y armonizada con otras organizaciones y actores afines.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="politicas">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Políticas asociativas</p><h2>Cómo trabajamos</h2></div>
+    <ul class="pol">
+      <li>Fortalecimiento de integración y representación gremial.</li>
+      <li>Alianzas estratégicas y relaciones de cooperación con otras organizaciones similares, instituciones del Estado, organizaciones no gubernamentales, instituciones académicas y de la cooperación.</li>
+      <li>Sostenibilidad y pertinencia social y política.</li>
+      <li>Formación y capacitación continua.</li>
+      <li>Promover la competitividad profesional en los distintos ámbitos.</li>
+      <li>Promoción de actividades académicas y de intercambio profesional.</li>
+      <li>Impulsar la realización de estudios e investigación sobre problemas relevantes y análisis de coyuntura.</li>
+      <li>Desarrollo de capacidades y construcción de sujetos políticos y sociales.</li>
+      <li>Desarrollo del pensamiento crítico y ruptura epistemológica.</li>
+      <li>Fortalecimiento de la asociatividad gremial en el departamento, región y ámbito nacional.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="historia" class="alt">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Nuestra historia</p><h2>Cómo nació la ATSQ</h2></div>
+    <div class="soon"><strong>Próximamente</strong>Aquí se publicará la historia de la Asociación.</div>
+  </div>
+</section>
+
+<section id="junta">
+  <div class="wrap">
+    <div class="head"><p class="eyebrow">Junta directiva 2025–2027</p><h2>Quienes nos representan</h2></div>
+    <div class="soon"><strong>Próximamente</strong>Aquí se presentará la Junta Directiva del período 2025–2027.</div>
+  </div>
+</section>
+
+<section id="identidad" class="alt">
+  <div class="wrap identity">
+    <div>
+      <p class="eyebrow">Identidad visual</p>
+      <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem)">Nuestro logotipo</h2>
+      <p style="color:var(--muted);margin-top:12px">El logotipo de la ATSQ combina los colores amarillo, negro, rojo y verde, con un apretón de manos en el centro.</p>
+      <div class="swatches" aria-hidden="true">
+        <span style="background:#f2c600"></span><span style="background:#141414"></span><span style="background:#c8281e"></span><span style="background:#2f7d3a"></span><span style="background:#e8873a"></span>
+      </div>
+    </div>
+    <div class="logo-card"><img src="/img/logo-atsq.png" alt="Logotipo ATSQ" loading="lazy" width="396" height="176"></div>
+  </div>
+</section>
+</main>
+
+<div class="strip"></div>
+<footer>
+  <div class="wrap row">
+    <img src="/img/logo-atsq.png" alt="ATSQ">
+    <p class="lema">“Por un Trabajo Social con presencia, posicionamiento e incidencia”</p>
+    <p>© <span id="y">2026</span> Asociación de Profesionales de Trabajo Social · Departamento del Quiché</p>
+  </div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('nav').classList.remove('open')}));
+</script>
+</body>
+</html>
